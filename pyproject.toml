@@ -1,0 +1,11 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "plato-live-data"
+version = "0.1.0"
+description = "Pull live fleet data from PLATO tile server (port 8847)"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+[project.urls]
+Repository = "https://github.com/SuperInstance/plato-live-data"

@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: plato-live-data
+Version: 0.1.0
+Summary: Pull live fleet data from PLATO tile server (port 8847)
+License: MIT
+Project-URL: Repository, https://github.com/SuperInstance/plato-live-data
+Requires-Python: >=3.8

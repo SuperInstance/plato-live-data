@@ -1,0 +1,8 @@
+README.md
+pyproject.toml
+src/plato_live_data/__init__.py
+src/plato_live_data/live.py
+src/plato_live_data.egg-info/PKG-INFO
+src/plato_live_data.egg-info/SOURCES.txt
+src/plato_live_data.egg-info/dependency_links.txt
+src/plato_live_data.egg-info/top_level.txt
