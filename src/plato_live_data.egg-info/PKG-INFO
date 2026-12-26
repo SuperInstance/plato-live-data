@@ -5,3 +5,5 @@ Summary: Pull live fleet data from PLATO tile server (port 8847)
 License: MIT
 Project-URL: Repository, https://github.com/SuperInstance/plato-live-data
 Requires-Python: >=3.8
+License-File: LICENSE
+Dynamic: license-file
